@@ -25,7 +25,6 @@ class BookPrediction(Base):
     book_id = Column(Integer, ForeignKey("books.id"), nullable=False)
     actual_price = Column(Float)
     predicted_category = Column(String(50))
-    confidence_score = Column(Float)
 
 
 class Biomarker(Base):
